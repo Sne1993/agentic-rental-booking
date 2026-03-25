@@ -1,17 +1,7 @@
 # 🏡 Agentic Rental Booking System
 **Autonomous Multi‑Step Planning Agent with Human‑In‑The‑Loop Approval — Powered by FastAPI**
 
-<div align="center">
 
-https://img.shields.io/badge/Python-3.10+-blue.svg
-https://img.shields.io/badge/FastAPI-0.115+-teal.svg
-https://img.shields.io/badge/Agentic%20AI-Enabled-purple.svg
-https://img.shields.io/badge/Status-Active-success.svg
-https://img.shields.io/badge/License-MIT-green.svg
-
-</div>
-
----
 
 ## ✨ Overview
 
